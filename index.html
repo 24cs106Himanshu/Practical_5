@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student & Event JSON Demo</title>
+    <link rel="stylesheet" href="practical_5_style.css">
+</head>
+<body>
+    <h1>Student Profiles & Events (JSON Demo)</h1>
+    <section>
+        <h2>Student Profiles</h2>
+        <div>
+            <label for="country">Country:</label>
+            <select id="country"></select>
+            <label for="state">State:</label>
+            <select id="state"></select>
+        </div>
+        <ul id="student-list"></ul>
+        <div id="student-pagination"></div>
+    </section>
+    <section>
+        <h2>Events</h2>
+        <ul id="event-list"></ul>
+    </section>
+    <section>
+        <h2>Custom CAPTCHA</h2>
+        <canvas id="captcha" width="120" height="40"></canvas>
+        <input id="captchaInput" placeholder="Enter CAPTCHA">
+        <button id="captchaCheck">Check</button>
+        <span id="captchaResult"></span>
+    </section>
+    <script src="Prac-5.js"></script>
+</body>
+</html>
